@@ -2,7 +2,7 @@
 
 **A comparative study of text preprocessing, representation, and model complexity**
 
-Undergraduate course project | CSE440 | BRAC University | 2026
+Undergraduate course project | CSE440: Natural Language Processing | BRAC University
 
 ## Research Overview
 
