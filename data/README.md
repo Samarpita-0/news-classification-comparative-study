@@ -39,3 +39,15 @@ dataset to illustrate the data format and preprocessing strategies.
 
 These samples are intended for demonstration only and are
 insufficient to reproduce the reported experimental results.
+
+## Preprocessing Examples
+
+The following examples illustrate how the three preprocessing
+strategies transform the same news headline. Text is truncated
+for readability.
+
+| No preprocessing | Extreme preprocessing | Balanced preprocessing | Topic |
+|---|---|---|---|
+| `<html> <body> News Headlines: ... Google Browser...` | news headlin googl browser may realiti... | google browser may reality... | Science and Technology |
+| `<html> <body> News Headlines: ... UA Football...` | news headlin ua footbal cat special incent... | ua football cat special incentive... | Sports |
+| `<html> <body> News Headlines: ... Toshiba...` | news headlin toshiba win hd dvd support... | toshiba wins hd dvd support... | Science and Technology |
